@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DC Hotel &amp; Resort | Private Pool Villas, Spa &amp; Fine Dining</title>
+  <meta name="description" content="Private pool villas, garden suites, Ayurveda and spa rituals, and three restaurants at DC Hotel &amp; Resort. See room rates and request your stay online." />
+  <!-- LAUNCH: delete the next line once all placeholder details are replaced (see README.md) -->
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://YOUR-DOMAIN.com/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#141413" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="DC Hotel &amp; Resort" />
+  <meta property="og:title" content="DC Hotel &amp; Resort | Private Pool Villas, Spa &amp; Fine Dining" />
+  <meta property="og:description" content="Private pool villas, garden suites, Ayurveda and spa rituals, and three restaurants at DC Hotel &amp; Resort. See room rates and request your stay online." />
+  <meta property="og:url" content="https://YOUR-DOMAIN.com/" />
+  <meta property="og:image" content="https://YOUR-DOMAIN.com/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "@id": "https://YOUR-DOMAIN.com/#hotel",
+  "name": "DC Hotel & Resort",
+  "url": "https://YOUR-DOMAIN.com/",
+  "image": "https://YOUR-DOMAIN.com/og.png",
+  "telephone": "+91 40 2345 6789",
+  "email": "reservations@dchotel.example",
+  "checkinTime": "15:00",
+  "checkoutTime": "12:00",
+  "priceRange": "₹38,000 - ₹1,85,000 per night",
+  "currenciesAccepted": "INR"
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-monogram">DC</span>
+        <span class="brand-text">
+          <strong>DC HOTEL</strong>
+          <small>&amp; RESORT</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#suites">Suites &amp; Villas</a>
+        <a href="#experiences">Wellness</a>
+        <a href="#dining">Dining</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="currency-toggle" id="currencyToggle" type="button" aria-label="Show prices in US dollars">
+          <span class="curr-opt active" data-curr="INR">₹ INR</span>
+          <span class="curr-sep">/</span>
+          <span class="curr-opt" data-curr="USD">$ USD</span>
+        </button>
+        <button class="btn btn-gold btn-sm" type="button" data-book>Reserve</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Architectural Sanctuary · Private Estate</p>
+      <h1>Where Stillness<br />Meets <em>Timeless</em> Luxury</h1>
+      <p class="hero-subtitle">
+        Private limestone villas, thermal infinity pools, and bespoke culinary rituals crafted for unhurried living.
+      </p>
+      <div class="hero-cta">
+        <button class="btn btn-gold" type="button" data-book>Book Your Stay</button>
+        <a href="#suites" class="btn btn-outline-light">Explore Suites</a>
+      </div>
+    </div>
+
+    <!-- Quick Booking Bar -->
+    <div class="container quick-book-wrap">
+      <form class="quick-book" id="quickBookForm">
+        <div class="qb-field">
+          <label for="qbCheckIn">Check-In</label>
+          <input type="date" id="qbCheckIn" required />
+        </div>
+        <div class="qb-field">
+          <label for="qbCheckOut">Check-Out</label>
+          <input type="date" id="qbCheckOut" required />
+        </div>
+        <div class="qb-field">
+          <label for="qbGuests">Guests</label>
+          <select id="qbGuests">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+          </select>
+        </div>
+        <div class="qb-field">
+          <label for="qbSuite">Accommodation</label>
+          <select id="qbSuite">
+            <option value="courtyard">Courtyard Horizon Suite</option>
+            <option value="cliffside">Cliffside Infinity Villa</option>
+            <option value="sanctuary">Royal Sanctuary Pool Residence</option>
+            <option value="pavilion">Garden Limestone Pavilion</option>
+            <option value="penthouse">The DC Sky Penthouse</option>
+            <option value="estate">Private 3-Bedroom Estate</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-dark qb-submit">Request Dates</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Philosophy / Highlights -->
+  <section class="section intro-section">
+    <div class="container intro-grid">
+      <div class="intro-copy">
+        <p class="eyebrow dark">The Philosophy</p>
+        <h2>Quiet Architecture, Deeply Restorative Care</h2>
+        <p>
+          Designed with hand-dressed sandstone, warm teak, and floor-to-ceiling glass, DC Hotel &amp; Resort dissolves the boundary between private sanctuary and untamed landscape. Every stay includes a dedicated butler, sunrise wellness rituals, and seasonal farm-to-table breakfast.
+        </p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num">28</span>
+          <span class="stat-label">Private Villas &amp; Suites</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">42m</span>
+          <span class="stat-label">Heated Infinity Pool</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Signature Dining Rooms</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Dedicated Butler Service</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Suites & Villas -->
+  <section class="section section-sand" id="suites">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Accommodations</p>
+          <h2>Suites &amp; Private Villas</h2>
+        </div>
+        <div class="filter-pills" id="suiteFilters">
+          <button class="pill active" aria-pressed="true" data-filter="all" type="button">All</button>
+          <button class="pill" aria-pressed="false" data-filter="suite" type="button">Suites</button>
+          <button class="pill" aria-pressed="false" data-filter="villa" type="button">Pool Villas</button>
+          <button class="pill" aria-pressed="false" data-filter="residence" type="button">Residences</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="suitesGrid">
+        <article class="suite-card" data-suite="courtyard" data-cat="suite" data-max="2" data-rate="38000">
+          <div class="suite-img">
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Courtyard Horizon Suite at DC Hotel &amp; Resort" width="1000" height="667" loading="lazy" />
+            <span class="suite-badge">Garden View</span>
+          </div>
+          <div class="suite-body">
+            <h3>Courtyard Horizon Suite</h3>
+            <div class="suite-meta">78 sqm · Up to 2 Guests</div>
+            <p class="suite-desc">Hand-dressed limestone suite opening onto a private lotus courtyard with soaking tub and teak verandah.</p>
+            <div class="amenities-list hidden"><span class="amenity-chip">King Canopy Bed</span><span class="amenity-chip">Private Verandah</span><span class="amenity-chip">Deep Soaking Tub</span><span class="amenity-chip">24/7 Butler</span><span class="amenity-chip">Organic Minibar</span><span class="amenity-chip">High-Speed Wi-Fi</span></div>
+            <div class="suite-footer">
+              <div class="price"><span class="money" data-inr="38000">₹38,000</span> <small>/ night</small></div>
+              <div class="suite-actions">
+                <button class="text-link" type="button" data-details="courtyard" aria-label="Courtyard Horizon Suite details">Details</button>
+                <button class="btn btn-gold btn-sm" type="button" data-book="courtyard" aria-label="Book Courtyard Horizon Suite">Book</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="suite-card" data-suite="cliffside" data-cat="villa" data-max="3" data-rate="68000">
+          <div class="suite-img">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Cliffside Infinity Villa at DC Hotel &amp; Resort" width="1000" height="667" loading="lazy" />
+            <span class="suite-badge">Infinity Pool</span>
+          </div>
+          <div class="suite-body">
+            <h3>Cliffside Infinity Villa</h3>
+            <div class="suite-meta">145 sqm · Up to 3 Guests</div>
+            <p class="suite-desc">Cantilevered villa featuring a heated 10m plunge pool, outdoor rain shower, and panoramic sunset deck.</p>
+            <div class="amenities-list hidden"><span class="amenity-chip">10m Heated Pool</span><span class="amenity-chip">Sunset Lounge Deck</span><span class="amenity-chip">Outdoor Rain Shower</span><span class="amenity-chip">Espresso Atelier</span><span class="amenity-chip">Private Butler</span><span class="amenity-chip">Evening Turndown</span></div>
+            <div class="suite-footer">
+              <div class="price"><span class="money" data-inr="68000">₹68,000</span> <small>/ night</small></div>
+              <div class="suite-actions">
+                <button class="text-link" type="button" data-details="cliffside" aria-label="Cliffside Infinity Villa details">Details</button>
+                <button class="btn btn-gold btn-sm" type="button" data-book="cliffside" aria-label="Book Cliffside Infinity Villa">Book</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="suite-card" data-suite="sanctuary" data-cat="residence" data-max="4" data-rate="115000">
+          <div class="suite-img">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Royal Sanctuary Pool Residence at DC Hotel &amp; Resort" width="1000" height="667" loading="lazy" />
+            <span class="suite-badge">Signature</span>
+          </div>
+          <div class="suite-body">
+            <h3>Royal Sanctuary Pool Residence</h3>
+            <div class="suite-meta">240 sqm · Up to 4 Guests</div>
+            <p class="suite-desc">Two-bedroom private compound with a full-length lap pool, wine library, and dedicated wellness alcove.</p>
+            <div class="amenities-list hidden"><span class="amenity-chip">16m Lap Pool</span><span class="amenity-chip">Private Wine Library</span><span class="amenity-chip">Dining Pavilion</span><span class="amenity-chip">In-Villa Spa Room</span><span class="amenity-chip">Chauffeur Service</span><span class="amenity-chip">Breakfast In-Villa</span></div>
+            <div class="suite-footer">
+              <div class="price"><span class="money" data-inr="115000">₹1,15,000</span> <small>/ night</small></div>
+              <div class="suite-actions">
+                <button class="text-link" type="button" data-details="sanctuary" aria-label="Royal Sanctuary Pool Residence details">Details</button>
+                <button class="btn btn-gold btn-sm" type="button" data-book="sanctuary" aria-label="Book Royal Sanctuary Pool Residence">Book</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="suite-card" data-suite="pavilion" data-cat="suite" data-max="2" data-rate="46000">
+          <div class="suite-img">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Garden Limestone Pavilion at DC Hotel &amp; Resort" width="1000" height="667" loading="lazy" />
+            <span class="suite-badge">Quiet Wing</span>
+          </div>
+          <div class="suite-body">
+            <h3>Garden Limestone Pavilion</h3>
+            <div class="suite-meta">92 sqm · Up to 2 Guests</div>
+            <p class="suite-desc">Minimalist sandstone sanctuary tucked within mature frangipani groves for uninterrupted privacy.</p>
+            <div class="amenities-list hidden"><span class="amenity-chip">Frangipani Courtyard</span><span class="amenity-chip">Freestanding Stone Tub</span><span class="amenity-chip">Bose Sound System</span><span class="amenity-chip">Tea Ceremony Set</span><span class="amenity-chip">Yoga Mats</span><span class="amenity-chip">24/7 Butler</span></div>
+            <div class="suite-footer">
+              <div class="price"><span class="money" data-inr="46000">₹46,000</span> <small>/ night</small></div>
+              <div class="suite-actions">
+                <button class="text-link" type="button" data-details="pavilion" aria-label="Garden Limestone Pavilion details">Details</button>
+                <button class="btn btn-gold btn-sm" type="button" data-book="pavilion" aria-label="Book Garden Limestone Pavilion">Book</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="suite-card" data-suite="penthouse" data-cat="residence" data-max="4" data-rate="94000" data-transfer>
+          <div class="suite-img">
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="The DC Sky Penthouse at DC Hotel &amp; Resort" width="1000" height="667" loading="lazy" />
+            <span class="suite-badge">Panoramic</span>
+          </div>
+          <div class="suite-body">
+            <h3>The DC Sky Penthouse</h3>
+            <div class="suite-meta">180 sqm · Up to 4 Guests</div>
+            <p class="suite-desc">Top-floor residence with wraparound terrace, starlight firepit, and bespoke travertine interiors.</p>
+            <div class="amenities-list hidden"><span class="amenity-chip">Wraparound Terrace</span><span class="amenity-chip">Starlight Firepit</span><span class="amenity-chip">Private Bar</span><span class="amenity-chip">Walk-in Dressing Room</span><span class="amenity-chip">Priority Dining</span><span class="amenity-chip">Airport Transfer</span></div>
+            <div class="suite-footer">
+              <div class="price"><span class="money" data-inr="94000">₹94,000</span> <small>/ night</small></div>
+              <div class="suite-actions">
+                <button class="text-link" type="button" data-details="penthouse" aria-label="The DC Sky Penthouse details">Details</button>
+                <button class="btn btn-gold btn-sm" type="button" data-book="penthouse" aria-label="Book The DC Sky Penthouse">Book</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="suite-card" data-suite="estate" data-cat="residence" data-max="6" data-rate="185000" data-transfer>
+          <div class="suite-img">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Private 3-Bedroom Estate at DC Hotel &amp; Resort" width="1000" height="667" loading="lazy" />
+            <span class="suite-badge">Ultra Private</span>
+          </div>
+          <div class="suite-body">
+            <h3>Private 3-Bedroom Estate</h3>
+            <div class="suite-meta">420 sqm · Up to 6 Guests</div>
+            <p class="suite-desc">Our flagship walled estate complete with private chef kitchen, cinema lounge, and 22m infinity pool.</p>
+            <div class="amenities-list hidden"><span class="amenity-chip">22m Infinity Pool</span><span class="amenity-chip">Private Chef &amp; Butler</span><span class="amenity-chip">Cinema Lounge</span><span class="amenity-chip">3 Ensuite Bedrooms</span><span class="amenity-chip">Gymnasium Alcove</span><span class="amenity-chip">Maybach Return</span></div>
+            <div class="suite-footer">
+              <div class="price"><span class="money" data-inr="185000">₹1,85,000</span> <small>/ night</small></div>
+              <div class="suite-actions">
+                <button class="text-link" type="button" data-details="estate" aria-label="Private 3-Bedroom Estate details">Details</button>
+                <button class="btn btn-gold btn-sm" type="button" data-book="estate" aria-label="Book Private 3-Bedroom Estate">Book</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wellness & Experiences -->
+  <section class="section" id="experiences">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Curated Rituals</p>
+          <h2>Wellness &amp; Experiences</h2>
+        </div>
+        <div class="tabs" id="experienceTabs">
+          <button class="tab-btn active" aria-pressed="true" data-tab="spa" type="button">Ayurveda &amp; Spa</button>
+          <button class="tab-btn" aria-pressed="false" data-tab="adventure" type="button">Private Excursions</button>
+          <button class="tab-btn" aria-pressed="false" data-tab="rituals" type="button">Mindfulness</button>
+        </div>
+      </div>
+
+      <div class="experiences-grid" id="experiencesGrid">
+        <article class="exp-card" data-tab-panel="spa" data-exp="abhyanga" data-inr="11500">
+          <span class="exp-dur">90 Minutes</span>
+          <h3>Royal Abhyanga Ritual</h3>
+          <p>Warm herbal oil massage harmonizing circadian rhythm and releasing deep muscular tension.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="11500">₹11,500</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card" data-tab-panel="spa" data-exp="shirodhara" data-inr="9800">
+          <span class="exp-dur">60 Minutes</span>
+          <h3>Shirodhara Stillness</h3>
+          <p>Continuous warm botanical stream poured gently across the brow to quiet the nervous system.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="9800">₹9,800</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card" data-tab-panel="spa" data-exp="sound" data-inr="8500">
+          <span class="exp-dur">75 Minutes</span>
+          <h3>Tibetan Sound &amp; Thermal Bath</h3>
+          <p>Resonant singing bowls followed by a mineral-rich thermal plunge inside the stone cavern.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="8500">₹8,500</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card hidden" data-tab-panel="adventure" data-exp="sunset-drive" data-inr="14000">
+          <span class="exp-dur">2.5 Hours</span>
+          <h3>Vintage Sunset Drive</h3>
+          <p>Chauffeured scenic route to the ridge with champagne service at golden hour.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="14000">₹14,000</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card hidden" data-tab-panel="adventure" data-exp="culinary-walk" data-inr="7500">
+          <span class="exp-dur">3 Hours</span>
+          <h3>Spice Estate &amp; Chef's Walk</h3>
+          <p>Guided harvest through organic heirloom gardens followed by a private tasting lunch.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="7500">₹7,500</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card hidden" data-tab-panel="adventure" data-exp="stargazing" data-inr="6200">
+          <span class="exp-dur">90 Minutes</span>
+          <h3>Private Astronomy Evening</h3>
+          <p>Telescope observation with our resident astronomer on the Obsidian Sky Deck.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="6200">₹6,200</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card hidden" data-tab-panel="rituals" data-exp="sunrise-yoga" data-inr="4500">
+          <span class="exp-dur">60 Minutes</span>
+          <h3>Sunrise Hatha Pavilion</h3>
+          <p>Private guided breathwork and gentle flow overlooking the misty valley.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="4500">₹4,500</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card hidden" data-tab-panel="rituals" data-exp="tea-ceremony" data-inr="3800">
+          <span class="exp-dur">45 Minutes</span>
+          <h3>Single-Estate Tea Ritual</h3>
+          <p>Curated tasting of rare first-flush Darjeeling and Oolong infusions.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="3800">₹3,800</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+        <article class="exp-card hidden" data-tab-panel="rituals" data-exp="pottery" data-inr="5400">
+          <span class="exp-dur">2 Hours</span>
+          <h3>Hand-Thrown Ceramic Studio</h3>
+          <p>Quiet studio session shaping sandstone vessels with our master potter.</p>
+          <div class="exp-foot">
+            <strong><span class="money" data-inr="5400">₹5,400</span></strong>
+            <button class="btn btn-gold btn-sm" type="button" aria-pressed="false">Add to Stay</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="itinerary-bar" id="itineraryBar">
+        <div>
+          <strong id="itinCount">0 experiences selected</strong>
+          <span id="itinTotal" class="itin-price">Total: ₹0</span>
+        </div>
+        <button class="btn btn-gold btn-sm" type="button" id="reviewItinerary">Review Itinerary</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fine Dining -->
+  <section class="section section-dark" id="dining">
+    <div class="container">
+      <div class="section-head light">
+        <div>
+          <p class="eyebrow">Culinary Artistry</p>
+          <h2>Dining &amp; Cellar</h2>
+        </div>
+        <button class="btn btn-outline-light btn-sm" type="button" data-dining="Saffron &amp; Ember">Reserve a Table</button>
+      </div>
+
+      <div class="dining-grid">
+        <article class="dining-card">
+          <img class="dining-img" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Saffron &amp; Ember dining room" width="1000" height="667" loading="lazy" />
+          <div class="dining-body">
+            <span class="dining-tag">Contemporary Tasting</span>
+            <h3>Saffron &amp; Ember</h3>
+            <p>Seven-course wood-fired tasting menus showcasing heritage grains, coastal catch, and rare botanicals.</p>
+            <div class="dining-meta">
+              <span>Dinner · 7:00 PM – 11:00 PM</span>
+              <button class="text-link light" type="button" data-dining="Saffron &amp; Ember">Reserve →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dining-card">
+          <img class="dining-img" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="The Limestone Pavilion courtyard restaurant" width="1000" height="667" loading="lazy" />
+          <div class="dining-body">
+            <span class="dining-tag">All-Day Courtyard</span>
+            <h3>The Limestone Pavilion</h3>
+            <p>Sun-drenched breakfasts, artisan single-estate coffee, and light Mediterranean plates overlooking the lotus pond.</p>
+            <div class="dining-meta">
+              <span>Daily · 7:00 AM – 6:00 PM</span>
+              <button class="text-link light" type="button" data-dining="The Limestone Pavilion">Reserve →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dining-card">
+          <img class="dining-img" src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Obsidian Sky Bar rooftop lounge" width="1000" height="667" loading="lazy" />
+          <div class="dining-body">
+            <span class="dining-tag">Rooftop Lounge</span>
+            <h3>Obsidian Sky Bar</h3>
+            <p>Small-batch botanical cocktails, aged single malts, and rare vintages beneath an unobstructed night sky.</p>
+            <div class="dining-meta">
+              <span>Evening · 5:30 PM – 12:30 AM</span>
+              <button class="text-link light" type="button" data-dining="Obsidian Sky Bar">Reserve →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow dark">Visual Journal</p>
+          <h2>Moments at DC Hotel</h2>
+        </div>
+        <div class="filter-pills" id="galleryFilters">
+          <button class="pill active" aria-pressed="true" data-gfilter="all" type="button">All</button>
+          <button class="pill" aria-pressed="false" data-gfilter="architecture" type="button">Architecture</button>
+          <button class="pill" aria-pressed="false" data-gfilter="suites" type="button">Interiors</button>
+          <button class="pill" aria-pressed="false" data-gfilter="wellness" type="button">Wellness</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-item" type="button" data-cat="architecture">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Main Infinity Pool at Dusk" width="1000" height="667" loading="lazy" />
+          <span class="gallery-cap" aria-hidden="true">Main Infinity Pool at Dusk</span>
+        </button>
+        <button class="gallery-item" type="button" data-cat="suites">
+          <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Cliffside Villa Living Space" width="1000" height="667" loading="lazy" />
+          <span class="gallery-cap" aria-hidden="true">Cliffside Villa Living Space</span>
+        </button>
+        <button class="gallery-item" type="button" data-cat="wellness">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Limestone Spa Sanctuary" width="1000" height="667" loading="lazy" />
+          <span class="gallery-cap" aria-hidden="true">Limestone Spa Sanctuary</span>
+        </button>
+        <button class="gallery-item" type="button" data-cat="architecture">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Evening Courtyard Reflections" width="1000" height="667" loading="lazy" />
+          <span class="gallery-cap" aria-hidden="true">Evening Courtyard Reflections</span>
+        </button>
+        <button class="gallery-item" type="button" data-cat="suites">
+          <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Private Soaking Suite" width="1000" height="667" loading="lazy" />
+          <span class="gallery-cap" aria-hidden="true">Private Soaking Suite</span>
+        </button>
+        <button class="gallery-item" type="button" data-cat="wellness">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Morning Pavilion Stillness" width="1000" height="667" loading="lazy" />
+          <span class="gallery-cap" aria-hidden="true">Morning Pavilion Stillness</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand light">
+          <span class="brand-monogram">DC</span>
+          <span class="brand-text">
+            <strong>DC HOTEL</strong>
+            <small>&amp; RESORT</small>
+          </span>
+        </div>
+        <p class="footer-desc">
+          An architectural sanctuary designed for stillness, culinary discovery, and restorative luxury.
+        </p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#suites">Suites &amp; Villas</a></li>
+          <li><a href="#experiences">Wellness &amp; Spa</a></li>
+          <li><a href="#dining">Dining &amp; Cellar</a></li>
+          <li><a href="#gallery">Visual Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Concierge</h4>
+        <ul>
+          <li><a href="mailto:reservations@dchotel.example">reservations@dchotel.example</a></li>
+          <li><a href="tel:+914023456789" id="hotelPhone">+91 40 2345 6789</a></li>
+          <li>24/7 Private Chauffeur Desk</li>
+          <li>Check-in: 3:00 PM · Check-out: 12:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 DC Hotel &amp; Resort. Illustrative hospitality concept.</span>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <dialog class="modal-backdrop" id="bookingModal" aria-labelledby="bookingTitle">
+    <div class="modal-panel modal-lg">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <p class="eyebrow dark">Reservation</p>
+      <h2 id="bookingTitle">Reserve Your Sanctuary</h2>
+      <form id="bookingForm" class="booking-layout">
+        <div class="booking-fields">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bkSuite">Select Suite / Villa</label>
+              <select id="bkSuite">
+                  <option value="courtyard">Courtyard Horizon Suite</option>
+                  <option value="cliffside">Cliffside Infinity Villa</option>
+                  <option value="sanctuary">Royal Sanctuary Pool Residence</option>
+                  <option value="pavilion">Garden Limestone Pavilion</option>
+                  <option value="penthouse">The DC Sky Penthouse</option>
+                  <option value="estate">Private 3-Bedroom Estate</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bkGuests">Guests</label>
+              <select id="bkGuests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bkCheckIn">Check-In</label>
+              <input type="date" id="bkCheckIn" required />
+            </div>
+            <div class="form-group">
+              <label for="bkCheckOut">Check-Out</label>
+              <input type="date" id="bkCheckOut" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <span class="group-label" id="addonsLabel">Bespoke Enhancements</span>
+            <div class="addons-list" role="group" aria-labelledby="addonsLabel">
+              <label class="addon-item">
+                <input type="checkbox" value="maybach" data-inr="12500" />
+                <span>Private Maybach Airport Transfer</span>
+                <strong class="addon-price"><span class="money" data-inr="12500">₹12,500</span></strong>
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" value="ayurveda" data-inr="18000" />
+                <span>Couples Royal Ayurveda Ritual (90 min)</span>
+                <strong class="addon-price"><span class="money" data-inr="18000">₹18,000</span></strong>
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" value="dining" data-inr="15000" />
+                <span>Private Candlelit Poolside Dinner</span>
+                <strong class="addon-price"><span class="money" data-inr="15000">₹15,000</span></strong>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bkName">Full Name</label>
+              <input type="text" id="bkName" placeholder="e.g. Aarav Mehta" autocomplete="name" maxlength="80" required />
+            </div>
+            <div class="form-group">
+              <label for="bkEmail">Email Address</label>
+              <input type="email" id="bkEmail" placeholder="name@example.com" autocomplete="email" maxlength="120" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bkPhone">Phone Number</label>
+            <input type="tel" id="bkPhone" placeholder="+91 98765 43210" autocomplete="tel" maxlength="20" required />
+          </div>
+          <label class="consent">
+            <input type="checkbox" id="bkConsent" required />
+            <span>I agree to share these details with the hotel over WhatsApp to arrange my request, as set out in the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+          </label>
+        </div>
+
+        <aside class="booking-summary">
+          <h3>Stay Summary</h3>
+          <div class="sum-line">
+            <span id="sumSuiteName">Suite</span>
+            <span id="sumRate">—</span>
+          </div>
+          <div class="sum-line">
+            <span id="sumNights">1 night</span>
+            <span id="sumBase">—</span>
+          </div>
+          <div class="sum-line">
+            <span>Enhancements</span>
+            <span id="sumAddons">₹0</span>
+          </div>
+          <div class="sum-line hidden" id="sumExpLine">
+            <span id="sumExpLabel">Experiences</span>
+            <span id="sumExp">₹0</span>
+          </div>
+          <div class="sum-line">
+            <span>GST on room (18%)</span>
+            <span id="sumTax">—</span>
+          </div>
+          <div class="sum-total">
+            <span>Estimate</span>
+            <strong id="sumTotal">—</strong>
+          </div>
+          <button type="submit" class="btn btn-gold full-width">Request Reservation</button>
+          <p class="sum-note">This is a request, not a confirmed booking. The hotel confirms availability, taxes on extras and the final price. <span id="usdNote" class="hidden">Dollar prices are approximate. Bills are in rupees.</span></p>
+        </aside>
+      </form>
+      <div id="bookingReceipt" class="receipt hidden" role="status" tabindex="-1"></div>
+    </div>
+  </dialog>
+
+  <!-- Suite Detail Modal -->
+  <dialog class="modal-backdrop" id="suiteModal" aria-labelledby="sdName">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <img id="sdImage" class="sd-img" alt="" />
+      <p class="eyebrow dark" id="sdMeta"></p>
+      <h2 id="sdName"></h2>
+      <p class="muted" id="sdDesc"></p>
+      <div class="amenities-list" id="sdAmenities"></div>
+      <div class="sd-foot">
+        <div class="price"><span class="money" id="sdRate"></span> <small>/ night</small></div>
+        <button class="btn btn-gold" type="button" id="sdBook">Reserve This Stay</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Dining Modal -->
+  <dialog class="modal-backdrop" id="diningModal" aria-labelledby="diningVenueTitle">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <p class="eyebrow dark">Table Reservation</p>
+      <h2 id="diningVenueTitle">Saffron &amp; Ember</h2>
+      <form id="diningForm" class="stack-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dnDate">Date</label>
+            <input type="date" id="dnDate" required />
+          </div>
+          <div class="form-group">
+            <label for="dnTime">Seating</label>
+            <select id="dnTime"></select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dnGuests">Party Size</label>
+            <select id="dnGuests">
+              <option>2 Guests</option>
+              <option>4 Guests</option>
+              <option>6 Guests</option>
+              <option>Private Dining (8+)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="dnName">Guest Name</label>
+            <input type="text" id="dnName" placeholder="Your name" autocomplete="name" maxlength="80" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="dnPhone">Phone Number</label>
+          <input type="tel" id="dnPhone" placeholder="+91 98765 43210" autocomplete="tel" maxlength="20" required />
+        </div>
+        <label class="consent">
+            <input type="checkbox" id="dnConsent" required />
+            <span>I agree to share these details with the hotel over WhatsApp to arrange my request, as set out in the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+          </label>
+        <button type="submit" class="btn btn-gold full-width">Request Table</button>
+      </form>
+      <div id="diningReceipt" class="receipt hidden" role="status" tabindex="-1"></div>
+    </div>
+  </dialog>
+
+  <!-- Itinerary Modal -->
+  <dialog class="modal-backdrop" id="itineraryModal" aria-labelledby="itinTitle">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+      <p class="eyebrow dark">Concierge Planner</p>
+      <h2 id="itinTitle">Your Experience Itinerary</h2>
+      <div id="itineraryList"></div>
+      <div class="sum-total">
+        <span>Estimated Total</span>
+        <strong id="itinModalTotal">₹0</strong>
+      </div>
+      <button class="btn btn-gold full-width" type="button" id="sendItinerary">Send Request to Concierge</button>
+      <p id="itinFeedback" class="receipt hidden" role="status" tabindex="-1"></p>
+    </div>
+  </dialog>
+
+  <!-- Lightbox Modal -->
+  <dialog class="modal-backdrop lightbox" id="lightboxModal" aria-label="Photo viewer">
+    <button class="modal-close light" type="button" data-close aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" type="button" data-move="-1" aria-label="Previous">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImage" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" type="button" data-move="1" aria-label="Next">›</button>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
